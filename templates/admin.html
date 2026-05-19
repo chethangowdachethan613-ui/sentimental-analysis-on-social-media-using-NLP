@@ -1,0 +1,29 @@
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+<h2>Admin Dashboard</h2>
+
+<table border="1" align="center">
+<tr>
+<th>ID</th><th>Comment</th><th>Sentiment</th><th>Time</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{row[0]}}</td>
+<td>{{row[1]}}</td>
+<td>{{row[2]}}</td>
+<td>{{row[3]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/dashboard">Back</a>
+</div>
+</body>
+</html>
